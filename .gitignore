@@ -1,0 +1,25 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Tue Dec 15 14:38:50 2026
+
+@author: DELL
+"""
+
+# Large raw and processed CSV datasets (documented in data/README.md)
+data/raw/*.csv
+data/processed/*.csv
+
+# Python & Spyder temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+
+# Excel temporary lock files
+~$*.xlsx
+
+# OS metadata
+.DS_Store
+Thumbs.db
+# Large Excel workbook with 96K-row PivotCache
+excel/*.xlsx
